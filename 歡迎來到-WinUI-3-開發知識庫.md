@@ -51,6 +51,6 @@
 
 ## 官方技術參考資源
 
-* [Windows App SDK 官方技術文件 - Microsoft Learn](https://microsoft.com)
-* [C++/WinRT 官方開發人員指南](https://microsoft.com)
-* [WinUI 3 Gallery 官方控制項範例庫](https://github.com)
+* [Windows App SDK 官方技術文件 - Microsoft Learn](https://learn.microsoft.com/zh-tw/windows/apps/windows-app-sdk/)
+* [C++/WinRT 官方開發人員指南](https://learn.microsoft.com/zh-tw/windows/apps/develop/cpp-winrt/intro-to-using-cpp-with-winrt)
+* [WinUI 3 Gallery 官方控制項範例庫](https://share.google/jXVZOfUBsj8fPgENp)
